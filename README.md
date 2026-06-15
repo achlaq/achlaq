@@ -4,12 +4,6 @@ A passionate **Software Engineer** and **IT Core Banking Professional** based in
 
 ---
 
-### 🚀 About Me
-- 💼 Currently working in the **IT Core Banking** division.
-- 🎓 Information Systems Alumnus.
-
----
-
 ### 🛠️ Tech Stack & Tools
 
 #### 💻 Backend & Ecosystem
@@ -17,7 +11,6 @@ A passionate **Software Engineer** and **IT Core Banking Professional** based in
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Go-000080?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Batch" />
 </p>
 
 #### 🖥️ Frontend UI
