@@ -32,9 +32,3 @@ A passionate **Software Engineer** and **IT Core Banking Professional** based in
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
----
-
-<p align="center">
-  <i>"Writing clean, maintainable, and highly-optimized code to power the future of technology."</i>
-</p>
